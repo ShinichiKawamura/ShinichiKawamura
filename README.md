@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Shinichi Kawamura 👋
 
-<!--
-**ShinichiKawamura/ShinichiKawamura** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a consultant specializing in Microsoft Dynamics 365 Business Central.
 
-Here are some ideas to get you started:
+Currently exploring:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- GitHub
+- GitHub Copilot
+- OpenAI Codex
+- Claude Code
+- Microsoft 365 Copilot
+
+This GitHub account contains my personal learning projects, experiments, and open-source work.
